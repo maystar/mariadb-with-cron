@@ -1,0 +1,24 @@
+{
+    "extends": [
+        "config:base"
+    ],
+    "docker": {
+        "enabled": true,
+        "baseBranches": [
+            "main"
+        ],
+        "automerge": true,
+        "automergeType": "branch",
+        "commitMessagePrefix": "fix: update base image"
+    },
+    "packageRules": [
+        {
+            "matchDepTypes": [
+                "dependencies"
+            ],
+            "automerge": true
+        }
+    ],
+    "prHourlyLimit": 0,
+    "prConcurrentLimit": 5
+}
